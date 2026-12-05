@@ -96,7 +96,7 @@
     "cross-env": "^5.2.0",
     "cross-var": "^1.1.0",
     "friendly-errors-webpack-plugin": "^1.7.0",
-    "glob": "^7.1.4",
+    "glob": "^14.0.6",
     "mocha": "^10.2.0",
     "mocha-webpack": "^1.1.0",
     "nodemon": "^2.0.20",
